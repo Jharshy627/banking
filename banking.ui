@@ -1,0 +1,152 @@
+<?xml version="1.0" ?>
+<ui version="4.0">
+ 
+ 
+ <class>ProjectWindow</class>
+ 
+ 
+ <widget class="QWidget" name="ProjectWindow">
+  
+  
+  <property name="windowTitle">
+   <string>Lab 9 Banking</string>
+  </property>
+  
+  
+  <layout class="QVBoxLayout" name="projectLayout">
+   <item>
+    <widget class="QStackedWidget" name="pages">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="loginPage">
+      <layout class="QVBoxLayout">
+       <item>
+        <widget class="QLabel" name="loginLabel">
+         <property name="text">
+          <string>Login name</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="loginName"/>
+       </item>
+       <item>
+        <widget class="QPushButton" name="loginButton">
+         <property name="text">
+          <string>Log In</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="bankPage">
+      <layout class="QVBoxLayout">
+       <item>
+        <layout class="QHBoxLayout">
+         <item>
+          <widget class="QLabel" name="holderLabel">
+           <property name="text">
+            <string>Account holder</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="holderName"/>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout">
+         <item>
+          <widget class="QRadioButton" name="standardButton">
+           <property name="text">
+            <string>Standard</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QRadioButton" name="savingsButton">
+           <property name="text">
+            <string>Savings</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="openButton">
+           <property name="text">
+            <string>Open Account</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QComboBox" name="accountBox"/>
+       </item>
+       <item>
+        <widget class="QLabel" name="balanceLabel">
+         <property name="text">
+          <string>Select an account</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout">
+         <item>
+          <widget class="QLabel" name="amountLabel">
+           <property name="text">
+            <string>Amount ($)</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="amountInput"/>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout">
+         <item>
+          <widget class="QPushButton" name="depositButton">
+           <property name="text">
+            <string>Deposit</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="withdrawButton">
+           <property name="text">
+            <string>Withdraw</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QPushButton" name="logoutButton">
+         <property name="text">
+          <string>Log Out</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="statusLabel"/>
+   </item>
+  </layout>
+  
+ 
+ </widget>
+ 
+ 
+ <resources/>
+ 
+ 
+ <connections/>
+ 
+
+</ui>
